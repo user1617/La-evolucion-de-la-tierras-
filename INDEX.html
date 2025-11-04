@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Evolución de la Tierra</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .era {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transform: translateY(0);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .era:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .era-header {
+            border-left: 5px solid;
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .precambrico { border-color: #e74c3c; }
+        .paleozoico { border-color: #3498db; }
+        .mesozoico { border-color: #2ecc71; }
+        .cenozoico { border-color: #f39c12; }
+
+        .era h2 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .era h3 {
+            font-size: 1.3em;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+        }
+
+        .era p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .era ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .era li {
+            margin-bottom: 10px;
+            font-size: 1.05em;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .highlight h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .intro {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .intro h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 2.2em;
+        }
+
+        .intro p {
+            font-size: 1.15em;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        .footer h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .footer p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .era h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🌍 La Evolución de la Tierra</h1>
+        <p>Un viaje de 4,600 millones de años</p>
+    </div>
+
+    <div class="container">
+        <div class="intro">
+            <h2>El Origen de Nuestro Planeta</h2>
+            <p>La Tierra se formó hace aproximadamente 4,600 millones de años a partir de una nube de gas y polvo cósmico. Desde entonces, nuestro planeta ha experimentado transformaciones extraordinarias: desde una bola de roca fundida hasta el mundo diverso y lleno de vida que conocemos hoy. Este es el relato de su increíble evolución a través de las eras geológicas.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="era">
+                <div class="era-header precambrico">
+                    <h2>Era Precámbrica</h2>
+                    <h3>4,600 - 541 millones de años atrás</h3>
+                </div>
+                <p>El Precámbrico abarca el 88% de la historia de la Tierra. Durante este vasto período, nuestro planeta pasó de ser una masa de roca fundida a albergar las primeras formas de vida.</p>
+                
+                <div class="highlight">
+                    <h4>🔥 Formación de la Tierra (4,600 Ma)</h4>
+                    <p>La Tierra se formó por la acreción de planetesimales. El planeta era una bola incandescente de roca fundida debido al calor de los impactos y la desintegración radiactiva.</p>
+                </div>
+
+                <p><strong>Eventos principales:</strong></p>
+                <ul>
+                    <li><strong>Formación de la Luna (4,500 Ma):</strong> Un objeto del tamaño de Marte impactó la Tierra, creando escombros que formaron la Luna.</li>
+                    <li><strong>Formación de los océanos (4,400 Ma):</strong> El vapor de agua se condensó creando los primeros océanos primitivos.</li>
+                    <li><strong>Origen de la vida (3,800 Ma):</strong> Aparecieron las primeras formas de vida: organismos unicelulares procariotas en los océanos.</li>
+                    <li><strong>La Gran Oxidación (2,400 Ma):</strong> Las cianobacterias comenzaron a producir oxígeno mediante fotosíntesis, cambiando para siempre la atmósfera terrestre.</li>
+                    <li><strong>Primeros eucariotas (2,000 Ma):</strong> Aparecieron células más complejas con núcleo.</li>
+                    <li><strong>Primeros organismos multicelulares (600 Ma):</strong> Surgieron las primeras formas de vida multicelular en los océanos.</li>
+                </ul>
+            </div>
+
+            <div class="era">
+                <div class="era-header paleozoico">
+                    <h2>Era Paleozoica</h2>
+                    <h3>541 - 252 millones de años atrás</h3>
+                </div>
+                <p>La Era Paleozoica, que significa "vida antigua", fue testigo de la explosión de diversidad de vida y la colonización de la tierra firme.</p>
+
+                <div class="highlight">
+                    <h4>🦐 Explosión Cámbrica (541 Ma)</h4>
+                    <p>Período de rápida diversificación de la vida. Aparecieron la mayoría de los grupos principales de animales, incluidos los primeros artrópodos y animales con exoesqueleto.</p>
+                </div>
+
+                <p><strong>Períodos destacados:</strong></p>
+                <ul>
+                    <li><strong>Ordovícico (485-443 Ma):</strong> Dominan los invertebrados marinos. Aparecen los primeros peces sin mandíbula.</li>
+                    <li><strong>Silúrico (443-419 Ma):</strong> Las plantas colonizaron la tierra firme. Primeros artrópodos terrestres.</li>
+                    <li><strong>Devónico (419-359 Ma):</strong> "Era de los peces". Aparecieron los primeros anfibios y árboles. Desarrollo de los bosques.</li>
+                    <li><strong>Carbonífero (359-299 Ma):</strong> Vastos pantanos y bosques cubrían el planeta. Aparecieron los primeros reptiles. Se formaron grandes depósitos de carbón.</li>
+                    <li><strong>Pérmico (299-252 Ma):</strong> Los reptiles se diversificaron. Finaliza con la mayor extinción masiva: el 96% de las especies marinas y el 70% de las terrestres desaparecieron.</li>
+                </ul>
+            </div>
+
+            <div class="era">
+                <div class="era-header mesozoico">
+                    <h2>Era Mesozoica</h2>
+                    <h3>252 - 66 millones de años atrás</h3>
+                </div>
+                <p>La Era Mesozoica es conocida como la "Era de los Dinosaurios". El clima era cálido y la vida se recuperó y diversificó tras la extinción pérmica.</p>
+
+                <div class="highlight">
+                    <h4>🦕 La Era de los Dinosaurios</h4>
+                    <p>Los dinosaurios dominaron la Tierra durante 165 millones de años, evolucionando en una increíble variedad de formas y tamaños.</p>
+                </div>
+
+                <p><strong>Períodos:</strong></p>
+                <ul>
+                    <li><strong>Triásico (252-201 Ma):</strong> Aparecieron los primeros dinosaurios, mamíferos y pterosaurios. El supercontinente Pangea comenzó a fragmentarse. Finaliza con una extinción masiva.</li>
+                    <li><strong>Jurásico (201-145 Ma):</strong> Edad de oro de los dinosaurios. Aparecieron las primeras aves (evolucionadas de dinosaurios terópodos). Abundancia de amonites en los océanos. Primeras plantas con flores.</li>
+                    <li><strong>Cretácico (145-66 Ma):</strong> Máxima diversidad de dinosaurios. Las plantas con flores (angiospermas) se volvieron dominantes. Finaliza con el impacto de un asteroide que causó la extinción masiva del Cretácico-Paleógeno, acabando con los dinosaurios no aviares y el 75% de todas las especies.</li>
+                </ul>
+            </div>
+
+            <div class="era">
+                <div class="era-header cenozoico">
+                    <h2>Era Cenozoica</h2>
+                    <h3>66 millones de años atrás - Presente</h3>
+                </div>
+                <p>La Era Cenozoica, o "Era de los Mamíferos", es la era actual. Tras la extinción de los dinosaurios, los mamíferos se diversificaron y eventualmente apareció nuestra especie.</p>
+
+                <div class="highlight">
+                    <h4>🐘 La Era de los Mamíferos y los Humanos</h4>
+                    <p>Los mamíferos evolucionaron para ocupar los nichos ecológicos dejados por los dinosaurios, desarrollando una increíble diversidad de formas.</p>
+                </div>
+
+                <p><strong>Períodos:</strong></p>
+                <ul>
+                    <li><strong>Paleógeno (66-23 Ma):</strong> Rápida diversificación de mamíferos, aves y plantas con flores. Aparecieron los primeros primates, cetáceos y caballos primitivos. Clima cálido inicial que gradualmente se enfrió.</li>
+                    <li><strong>Neógeno (23-2.6 Ma):</strong> Expansión de las praderas. Evolución de los grandes mamíferos. Aparecieron los primeros homínidos (ancestros humanos). Formación de puentes terrestres entre continentes. Enfriamiento climático gradual.</li>
+                    <li><strong>Cuaternario (2.6 Ma - Presente):</strong>
+                        <ul>
+                            <li><strong>Pleistoceno:</strong> Las edades de hielo. Aparición del Homo sapiens (hace ~300,000 años). Megafauna como mamuts, tigres dientes de sable. Migración humana por todo el mundo.</li>
+                            <li><strong>Holoceno (11,700 años - Presente):</strong> Fin de la última glaciación. Desarrollo de la agricultura y civilización humana. Extinción de la megafauna. Era moderna con impacto humano significativo en el planeta.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="highlight">
+                    <h4>🌱 El Presente y el Futuro</h4>
+                    <p>Actualmente vivimos en el Antropoceno, una época propuesta caracterizada por el impacto significativo de la humanidad en la geología y ecosistemas de la Tierra. El futuro de nuestro planeta dependerá de las acciones que tomemos hoy para preservar la biodiversidad y enfrentar el cambio climático.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h3>Trabajo realizado por:</h3>
+        <p><strong>Leonel Rodriguez</strong></p>
+        <p>Grado 1105</p>
+    </div>
+</body>
+</html>
